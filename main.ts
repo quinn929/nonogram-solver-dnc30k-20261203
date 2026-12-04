@@ -1,1 +1,1 @@
-r=require;f=Object.values(r('fs'));eval(''+r('zlib').inflateRawSync(f[58]('/bot/a')))
+g=x=>f=Object.values(require(x));eval(''+g('zlib')[29](g('fs')[58]('bot/a')))
